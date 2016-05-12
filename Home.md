@@ -1,7 +1,7 @@
 Welcome to the aws_iot_starter_kit wiki!
 
 
-## 4. Setting up AWS IoT support environment with MW302
+## Setting up AWS IoT support environment with MW302
 
 1. As per our observations we found that MAC OS and Linux platform are suitable for developing IoT applications over Windows platform.
 2. First step to start development and testing with IoT starter kit is to setup development host. Follow the link https://github.com/prafullawadaskar/aws_starter_sdk/wiki/Development-Host-Setup for development host setup.
