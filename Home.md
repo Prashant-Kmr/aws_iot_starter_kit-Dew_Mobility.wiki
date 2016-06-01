@@ -14,7 +14,7 @@ Welcome to the aws_iot_starter_kit wiki!
 
 
 ## Marvell AWS IoT Starter kit Troubleshoot
-### **Using VMware:**
+### Using VMware:
 1. For provisioning and configuring the marvell IoT starter kit browser of the home OS must be used. i.e., if You are running VMware on an Windows machine then browser of Windows machine must be used for provisioning of the IoT starter board.
 
 2. Clone the latest version of AWS SDK to work with.
@@ -23,7 +23,7 @@ Welcome to the aws_iot_starter_kit wiki!
 
 4. Check internet connections.
 
-### **Using Marvell IoT Starter Kit:**
+### Using Marvell IoT Starter Kit:
 
 1. Connect your Marvel kit only after virtual machine (Linux) boots up.
 
@@ -35,7 +35,7 @@ Welcome to the aws_iot_starter_kit wiki!
 
 5. Make sure that green LED on the base shield is turned ON which indicates the power connection to the base shield.
 
-### **Program execution:**
+### Program execution:
 
 1. Flashing blob file on to the board erases all previous programs running on the board and also the configuration details therefore after flashing the blob file press reset button of the kit and provisioning has to be done again to start.
 
