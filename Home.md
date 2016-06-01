@@ -42,5 +42,5 @@ Welcome to the aws_iot_starter_kit wiki!
 2. To build an application _make_ command is used with the filename of the application.
 
 3. After building application it must be loaded on to the IoT starter board using the command 
-_./wmsdk/tools/OpenOCD/flash.py --mcufw ./bin/mw302_rd/<filename>.bin_
+_./wmsdk/tools/OpenOCD/flash.py --mcufw ./bin/mw302_rd/filename.bin_
 and press reset button on the starter kit.
