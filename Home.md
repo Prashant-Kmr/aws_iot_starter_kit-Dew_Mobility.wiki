@@ -13,7 +13,7 @@ Welcome to the aws_iot_starter_kit wiki!
 8. To test the sensors demo follow the link https://github.com/prafullawadaskar/aws_starter_sdk/wiki/Marvell's-AWS-IoT-Starter-Kit-to-Interface-Grove-Sensors.
 
 
-## Marvell AWS IoT Starter kit Troubleshoot Q/As
+## Marvell AWS IoT Starter kit Troubleshoot
 ### **Using VMware:**
 1. For provisioning and configuring the marvell IoT starter kit browser of the home OS must be used. i.e., if You are running VMware on an Windows machine then browser of Windows machine must be used for provisioning of the IoT starter board.
 
@@ -23,7 +23,7 @@ Welcome to the aws_iot_starter_kit wiki!
 
 4. Check internet connections.
 
-**### Using Marvell IoT Starter Kit:**
+### **Using Marvell IoT Starter Kit:**
 
 1. Connect your Marvel kit only after virtual machine (Linux) boots up.
 
